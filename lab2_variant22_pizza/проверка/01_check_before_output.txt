@@ -1,0 +1,44 @@
+ пользователь |   база   | адрес | порт |        время проверки         
+--------------+----------+-------+------+-------------------------------
+ postgres     | postgres | ::1   | 5432 | 2026-10-14 16:37:14.805215+06
+(1 row)
+
+                                 version                                 
+-------------------------------------------------------------------------
+ PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35219, 64-bit
+(1 row)
+
+      name       |       setting       
+-----------------+---------------------
+ lc_messages     | Russian_Russia.1251
+ lc_monetary     | Russian_Russia.1251
+ lc_numeric      | Russian_Russia.1251
+ lc_time         | Russian_Russia.1251
+ server_encoding | UTF8
+ server_version  | 18.1
+ TimeZone        | Asia/Omsk
+(7 rows)
+
+ sales существует 
+------------------
+ f
+(1 row)
+
+   база    | владелец | кодировка | провайдер локали |     LC_COLLATE      |      LC_CTYPE       | табл. пространство | лимит подключений | шаблон 
+-----------+----------+-----------+------------------+---------------------+---------------------+--------------------+-------------------+--------
+ postgres  | postgres | UTF8      | c                | Russian_Russia.1251 | Russian_Russia.1251 | pg_default         |                -1 | f
+ template0 | postgres | UTF8      | c                | Russian_Russia.1251 | Russian_Russia.1251 | pg_default         |                -1 | t
+ template1 | postgres | UTF8      | c                | Russian_Russia.1251 | Russian_Russia.1251 | pg_default         |                -1 | t
+(3 rows)
+
+ табличное пространство | владелец 
+------------------------+----------
+ pg_default             | postgres
+ pg_global              | postgres
+(2 rows)
+
+ rolname  | rolsuper | rolcreatedb 
+----------+----------+-------------
+ postgres | t        | t
+(1 row)
+

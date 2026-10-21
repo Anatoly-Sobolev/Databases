@@ -1,0 +1,179 @@
+<mxfile host="app.diagrams.net" agent="Codex">
+  <diagram id="er-pizza-v22" name="ER-диаграмма">
+    <mxGraphModel dx="1212" dy="640" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="order" parent="1" style="swimlane;html=1;startSize=34;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;fontStyle=1;fontSize=15;align=center;" value="ЗАКАЗ" vertex="1">
+          <mxGeometry height="205" width="240" x="70" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="order_pk" parent="order" style="shape=partialRectangle;html=1;top=1;bottom=1;left=0;right=0;fillColor=none;strokeColor=#000000;align=left;verticalAlign=middle;spacingLeft=66;fontSize=14;" value="&lt;u&gt;id_заказа&lt;/u&gt;" vertex="1">
+          <mxGeometry height="32" width="240" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="order_pk_label" parent="order" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;" value="&lt;b&gt;PK&lt;/b&gt;" vertex="1">
+          <mxGeometry height="32" width="52" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="order_key_divider" parent="order" style="shape=line;html=1;strokeColor=#000000;direction=south;" value="" vertex="1">
+          <mxGeometry height="171" width="1" x="52" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="order_date" parent="order" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=66;fontSize=14;" value="Дата заказа" vertex="1">
+          <mxGeometry height="27" width="240" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="order_address" parent="order" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=66;fontSize=14;" value="Адрес клиента" vertex="1">
+          <mxGeometry height="27" width="240" y="97" as="geometry" />
+        </mxCell>
+        <mxCell id="order_time" parent="order" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=66;fontSize=14;" value="Время заказа" vertex="1">
+          <mxGeometry height="27" width="240" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="delivery_time" parent="order" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=66;fontSize=14;" value="Время доставки" vertex="1">
+          <mxGeometry height="27" width="240" y="151" as="geometry" />
+        </mxCell>
+        <mxCell id="orderline" parent="1" style="swimlane;html=1;startSize=34;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;fontStyle=1;fontSize=15;align=center;" value="ПОЗИЦИЯ ЗАКАЗА" vertex="1">
+          <mxGeometry height="175" width="270" x="430" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="orderline_pk" parent="orderline" style="shape=partialRectangle;html=1;top=1;bottom=1;left=0;right=0;fillColor=none;strokeColor=#000000;align=left;verticalAlign=middle;spacingLeft=66;fontSize=14;" value="&lt;u&gt;id_позиции&lt;/u&gt;" vertex="1">
+          <mxGeometry height="32" width="270" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="orderline_order_fk" parent="orderline" style="shape=partialRectangle;html=1;top=0;bottom=1;left=0;right=0;fillColor=none;strokeColor=#000000;align=left;verticalAlign=middle;spacingLeft=66;fontSize=14;" value="id_заказа" vertex="1">
+          <mxGeometry height="32" width="270" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="orderline_item_fk" parent="orderline" style="shape=partialRectangle;html=1;top=0;bottom=1;left=0;right=0;fillColor=none;strokeColor=#000000;align=left;verticalAlign=middle;spacingLeft=66;fontSize=14;" value="id_изделия" vertex="1">
+          <mxGeometry height="32" width="270" y="98" as="geometry" />
+        </mxCell>
+        <mxCell id="orderline_pk_label" parent="orderline" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;" value="&lt;b&gt;PK&lt;/b&gt;" vertex="1">
+          <mxGeometry height="32" width="52" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="orderline_order_fk_label" parent="orderline" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;" value="&lt;b&gt;FK&lt;/b&gt;" vertex="1">
+          <mxGeometry height="32" width="52" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="orderline_item_fk_label" parent="orderline" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;" value="&lt;b&gt;FK&lt;/b&gt;" vertex="1">
+          <mxGeometry height="32" width="52" y="98" as="geometry" />
+        </mxCell>
+        <mxCell id="orderline_key_divider" parent="orderline" style="shape=line;html=1;strokeColor=#000000;direction=south;" value="" vertex="1">
+          <mxGeometry height="141" width="1" x="52" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="ordered_qty" parent="orderline" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=66;fontSize=14;" value="Количество заказанных&amp;nbsp;&lt;div&gt;изделий&lt;/div&gt;" vertex="1">
+          <mxGeometry height="27" width="270" y="136" as="geometry" />
+        </mxCell>
+        <mxCell id="item" parent="1" style="swimlane;html=1;startSize=34;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;fontStyle=1;fontSize=15;align=center;" value="ИЗДЕЛИЕ" vertex="1">
+          <mxGeometry height="145" width="250" x="800" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="item_pk" parent="item" style="shape=partialRectangle;html=1;top=1;bottom=1;left=0;right=0;fillColor=none;strokeColor=#000000;align=left;verticalAlign=middle;spacingLeft=66;fontSize=14;" value="&lt;u&gt;id_изделия&lt;/u&gt;" vertex="1">
+          <mxGeometry height="32" width="250" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="item_pk_label" parent="item" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;" value="&lt;b&gt;PK&lt;/b&gt;" vertex="1">
+          <mxGeometry height="32" width="52" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="item_key_divider" parent="item" style="shape=line;html=1;strokeColor=#000000;direction=south;" value="" vertex="1">
+          <mxGeometry height="111" width="1" x="52" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="item_name" parent="item" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=66;fontSize=14;" value="Наименование изделия" vertex="1">
+          <mxGeometry height="27" width="250" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="item_price" parent="item" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=66;fontSize=14;" value="Цена" vertex="1">
+          <mxGeometry height="27" width="250" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="product" parent="1" style="swimlane;html=1;startSize=34;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;fontStyle=1;fontSize=15;align=center;" value="ПРОДУКТ" vertex="1">
+          <mxGeometry height="175" width="240" x="70" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="product_pk" parent="product" style="shape=partialRectangle;html=1;top=1;bottom=1;left=0;right=0;fillColor=none;strokeColor=#000000;align=left;verticalAlign=middle;spacingLeft=66;fontSize=14;" value="&lt;u&gt;id_продукта&lt;/u&gt;" vertex="1">
+          <mxGeometry height="32" width="240" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="product_pk_label" parent="product" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;" value="&lt;b&gt;PK&lt;/b&gt;" vertex="1">
+          <mxGeometry height="32" width="52" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="product_key_divider" parent="product" style="shape=line;html=1;strokeColor=#000000;direction=south;" value="" vertex="1">
+          <mxGeometry height="141" width="1" x="52" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="product_name" parent="product" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=66;fontSize=14;" value="Наименование продукта" vertex="1">
+          <mxGeometry height="27" width="240" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="unit" parent="product" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=66;fontSize=14;" value="Единица измерения" vertex="1">
+          <mxGeometry height="27" width="240" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="unit_price" parent="product" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=66;fontSize=14;" value="Цена за единицу" vertex="1">
+          <mxGeometry height="27" width="240" y="136" as="geometry" />
+        </mxCell>
+        <mxCell id="recipe" parent="1" style="swimlane;html=1;startSize=34;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;fontStyle=1;fontSize=15;align=center;" value="РЕЦЕПТУРА" vertex="1">
+          <mxGeometry height="185" width="270" x="430" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="recipe_pk" parent="recipe" style="shape=partialRectangle;html=1;top=1;bottom=1;left=0;right=0;fillColor=none;strokeColor=#000000;align=left;verticalAlign=middle;spacingLeft=66;fontSize=14;" value="&lt;u&gt;id_рецептуры&lt;/u&gt;" vertex="1">
+          <mxGeometry height="32" width="270" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="recipe_item_fk" parent="recipe" style="shape=partialRectangle;html=1;top=0;bottom=1;left=0;right=0;fillColor=none;strokeColor=#000000;align=left;verticalAlign=middle;spacingLeft=66;fontSize=14;" value="id_изделия" vertex="1">
+          <mxGeometry height="32" width="270" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="recipe_product_fk" parent="recipe" style="shape=partialRectangle;html=1;top=0;bottom=1;left=0;right=0;fillColor=none;strokeColor=#000000;align=left;verticalAlign=middle;spacingLeft=66;fontSize=14;" value="id_продукта" vertex="1">
+          <mxGeometry height="32" width="270" y="98" as="geometry" />
+        </mxCell>
+        <mxCell id="recipe_pk_label" parent="recipe" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;" value="&lt;b&gt;PK&lt;/b&gt;" vertex="1">
+          <mxGeometry height="32" width="52" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="recipe_item_fk_label" parent="recipe" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;" value="&lt;b&gt;FK&lt;/b&gt;" vertex="1">
+          <mxGeometry height="32" width="52" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="recipe_product_fk_label" parent="recipe" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;" value="&lt;b&gt;FK&lt;/b&gt;" vertex="1">
+          <mxGeometry height="32" width="52" y="98" as="geometry" />
+        </mxCell>
+        <mxCell id="recipe_key_divider" parent="recipe" style="shape=line;html=1;strokeColor=#000000;direction=south;" value="" vertex="1">
+          <mxGeometry height="151" width="1" x="52" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="product_qty" parent="recipe" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=66;fontSize=14;" value="Количество продукта" vertex="1">
+          <mxGeometry height="27" width="270" y="136" as="geometry" />
+        </mxCell>
+        <mxCell id="production" parent="1" style="swimlane;html=1;startSize=34;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;fontStyle=1;fontSize=15;align=center;" value="ИЗГОТОВЛЕНИЕ" vertex="1">
+          <mxGeometry height="215" width="270" x="800" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="production_pk" parent="production" style="shape=partialRectangle;html=1;top=1;bottom=1;left=0;right=0;fillColor=none;strokeColor=#000000;align=left;verticalAlign=middle;spacingLeft=66;fontSize=14;" value="&lt;u&gt;id_изготовления&lt;/u&gt;" vertex="1">
+          <mxGeometry height="32" width="270" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="production_item_fk" parent="production" style="shape=partialRectangle;html=1;top=0;bottom=1;left=0;right=0;fillColor=none;strokeColor=#000000;align=left;verticalAlign=middle;spacingLeft=66;fontSize=14;" value="id_изделия" vertex="1">
+          <mxGeometry height="32" width="270" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="production_pk_label" parent="production" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;" value="&lt;b&gt;PK&lt;/b&gt;" vertex="1">
+          <mxGeometry height="32" width="52" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="production_item_fk_label" parent="production" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;" value="&lt;b&gt;FK&lt;/b&gt;" vertex="1">
+          <mxGeometry height="32" width="52" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="production_key_divider" parent="production" style="shape=line;html=1;strokeColor=#000000;direction=south;" value="" vertex="1">
+          <mxGeometry height="181" width="1" x="52" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="production_date" parent="production" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=66;fontSize=14;" value="Дата изготовления" vertex="1">
+          <mxGeometry height="27" width="270" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="production_qty" parent="production" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=66;fontSize=14;whiteSpace=wrap;" value="Количество изготовленных изделий" vertex="1">
+          <mxGeometry height="40" width="270" y="136" as="geometry" />
+        </mxCell>
+        <mxCell id="baker" parent="production" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=66;fontSize=14;" value="Пекарь" vertex="1">
+          <mxGeometry height="27" width="270" y="176" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_order_orderline" edge="1" parent="1" source="order_pk" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERoneToMany;endFill=0;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="orderline_order_fk">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_item_orderline" edge="1" parent="1" source="item_pk" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERoneToMany;endFill=0;strokeColor=#000000;strokeWidth=1.5;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="orderline_item_fk">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_product_recipe" edge="1" parent="1" source="product_pk" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERoneToMany;endFill=0;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="recipe_product_fk">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_item_recipe" edge="1" parent="1" source="item_pk" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERoneToMany;endFill=0;strokeColor=#000000;strokeWidth=1.5;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="recipe_item_fk">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="750" y="230" />
+              <mxPoint x="750" y="522" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_item_production" edge="1" parent="1" source="item_pk" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERoneToMany;endFill=0;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="production_item_fk">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1110" y="230" />
+              <mxPoint x="1110" y="512" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
