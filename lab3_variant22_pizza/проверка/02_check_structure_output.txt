@@ -1,0 +1,212 @@
+=== Таблицы базы sales ===
+                                                      List of tables
+ Schema |    Name     | Type  |  Owner   | Persistence | Access method |    Size    |             Description             
+--------+-------------+-------+----------+-------------+---------------+------------+-------------------------------------
+ public | bakers      | table | postgres | permanent   | heap          | 16 kB      | Пекарь (ПЕКАРЬ)
+ public | items       | table | postgres | permanent   | heap          | 16 kB      | Изделие (ИЗДЕЛИЕ)
+ public | order_items | table | postgres | permanent   | heap          | 8192 bytes | Позиция заказа (ПОЗИЦИЯ ЗАКАЗА)
+ public | orders      | table | postgres | permanent   | heap          | 16 kB      | Заказ (ЗАКАЗ)
+ public | production  | table | postgres | permanent   | heap          | 0 bytes    | Изготовление изделий (ИЗГОТОВЛЕНИЕ)
+ public | products    | table | postgres | permanent   | heap          | 8192 bytes | Продукт (ПРОДУКТ)
+ public | recipes     | table | postgres | permanent   | heap          | 0 bytes    | Рецептура изделия (РЕЦЕПТУРА)
+(7 rows)
+
+=== Структура таблиц ===
+                                    Table "public.items"
+   Column   |     Type      | Collation | Nullable |                Default                 
+------------+---------------+-----------+----------+----------------------------------------
+ item_id    | integer       |           | not null | nextval('items_item_id_seq'::regclass)
+ item_name  | text          |           | not null | 
+ item_price | numeric(10,2) |           | not null | 
+Indexes:
+    "items_pkey" PRIMARY KEY, btree (item_id)
+    "idx_item_name" btree (item_name)
+    "uq_item_name" UNIQUE CONSTRAINT, btree (item_name)
+Check constraints:
+    "ch_item_price" CHECK (item_price > 0::numeric)
+Referenced by:
+    TABLE "order_items" CONSTRAINT "fk_oi_item" FOREIGN KEY (oi_item_id) REFERENCES items(item_id) ON UPDATE CASCADE ON DELETE RESTRICT
+    TABLE "production" CONSTRAINT "fk_prd_item" FOREIGN KEY (prd_item_id) REFERENCES items(item_id) ON UPDATE CASCADE ON DELETE RESTRICT
+    TABLE "recipes" CONSTRAINT "fk_rec_item" FOREIGN KEY (rec_item_id) REFERENCES items(item_id) ON UPDATE CASCADE ON DELETE CASCADE
+
+                                      Table "public.products"
+     Column      |     Type      | Collation | Nullable |                  Default                  
+-----------------+---------------+-----------+----------+-------------------------------------------
+ prod_id         | integer       |           | not null | nextval('products_prod_id_seq'::regclass)
+ prod_name       | text          |           | not null | 
+ prod_unit       | text          |           | not null | 
+ prod_unit_price | numeric(10,2) |           | not null | 
+Indexes:
+    "products_pkey" PRIMARY KEY, btree (prod_id)
+    "idx_prod_name" btree (prod_name)
+    "uq_prod_name" UNIQUE CONSTRAINT, btree (prod_name)
+Check constraints:
+    "ch_prod_unit" CHECK (prod_unit = ANY (ARRAY['кг'::text, 'г'::text, 'л'::text, 'мл'::text, 'шт'::text]))
+    "ch_prod_unit_price" CHECK (prod_unit_price > 0::numeric)
+Referenced by:
+    TABLE "recipes" CONSTRAINT "fk_rec_prod" FOREIGN KEY (rec_prod_id) REFERENCES products(prod_id) ON UPDATE CASCADE ON DELETE RESTRICT
+
+                                    Table "public.bakers"
+     Column      |  Type   | Collation | Nullable |                 Default                  
+-----------------+---------+-----------+----------+------------------------------------------
+ baker_id        | integer |           | not null | nextval('bakers_baker_id_seq'::regclass)
+ baker_full_name | text    |           | not null | 
+Indexes:
+    "bakers_pkey" PRIMARY KEY, btree (baker_id)
+    "idx_baker_full_name" btree (baker_full_name)
+Referenced by:
+    TABLE "production" CONSTRAINT "fk_prd_baker" FOREIGN KEY (prd_baker_id) REFERENCES bakers(baker_id) ON UPDATE CASCADE ON DELETE RESTRICT
+
+                                           Table "public.orders"
+      Column       |          Type          | Collation | Nullable |                Default                 
+-------------------+------------------------+-----------+----------+----------------------------------------
+ ord_id            | integer                |           | not null | nextval('orders_ord_id_seq'::regclass)
+ ord_date          | date                   |           | not null | CURRENT_DATE
+ ord_time          | time without time zone |           | not null | 
+ ord_address       | text                   |           | not null | 
+ ord_delivery_time | time without time zone |           |          | 
+Indexes:
+    "orders_pkey" PRIMARY KEY, btree (ord_id)
+    "idx_ord_date" btree (ord_date)
+Check constraints:
+    "ch_ord_date" CHECK (ord_date > '2000-01-01'::date AND ord_date <= CURRENT_DATE)
+Referenced by:
+    TABLE "order_items" CONSTRAINT "fk_oi_order" FOREIGN KEY (oi_ord_id) REFERENCES orders(ord_id) ON UPDATE CASCADE ON DELETE CASCADE
+
+                                Table "public.order_items"
+   Column   |  Type   | Collation | Nullable |                  Default                   
+------------+---------+-----------+----------+--------------------------------------------
+ oi_id      | integer |           | not null | nextval('order_items_oi_id_seq'::regclass)
+ oi_ord_id  | integer |           | not null | 
+ oi_item_id | integer |           | not null | 
+ oi_qty     | integer |           | not null | 1
+Indexes:
+    "order_items_pkey" PRIMARY KEY, btree (oi_id)
+    "idx_oi_item_id" btree (oi_item_id)
+    "idx_oi_ord_id" btree (oi_ord_id)
+    "uq_oi_ord_item" UNIQUE CONSTRAINT, btree (oi_ord_id, oi_item_id)
+Check constraints:
+    "ch_oi_qty" CHECK (oi_qty > 0 AND oi_qty <= 100)
+Foreign-key constraints:
+    "fk_oi_item" FOREIGN KEY (oi_item_id) REFERENCES items(item_id) ON UPDATE CASCADE ON DELETE RESTRICT
+    "fk_oi_order" FOREIGN KEY (oi_ord_id) REFERENCES orders(ord_id) ON UPDATE CASCADE ON DELETE CASCADE
+
+                                    Table "public.recipes"
+    Column    |     Type      | Collation | Nullable |                 Default                 
+--------------+---------------+-----------+----------+-----------------------------------------
+ rec_id       | integer       |           | not null | nextval('recipes_rec_id_seq'::regclass)
+ rec_item_id  | integer       |           | not null | 
+ rec_prod_id  | integer       |           | not null | 
+ rec_prod_qty | numeric(10,3) |           | not null | 
+Indexes:
+    "recipes_pkey" PRIMARY KEY, btree (rec_id)
+    "idx_rec_item_id" btree (rec_item_id)
+    "idx_rec_prod_id" btree (rec_prod_id)
+    "uq_rec_item_prod" UNIQUE CONSTRAINT, btree (rec_item_id, rec_prod_id)
+Check constraints:
+    "ch_rec_prod_qty" CHECK (rec_prod_qty > 0::numeric)
+Foreign-key constraints:
+    "fk_rec_item" FOREIGN KEY (rec_item_id) REFERENCES items(item_id) ON UPDATE CASCADE ON DELETE CASCADE
+    "fk_rec_prod" FOREIGN KEY (rec_prod_id) REFERENCES products(prod_id) ON UPDATE CASCADE ON DELETE RESTRICT
+
+                                 Table "public.production"
+    Column    |  Type   | Collation | Nullable |                  Default                   
+--------------+---------+-----------+----------+--------------------------------------------
+ prd_id       | integer |           | not null | nextval('production_prd_id_seq'::regclass)
+ prd_item_id  | integer |           | not null | 
+ prd_baker_id | integer |           | not null | 
+ prd_date     | date    |           | not null | CURRENT_DATE
+ prd_qty      | integer |           | not null | 
+Indexes:
+    "production_pkey" PRIMARY KEY, btree (prd_id)
+    "idx_prd_baker_id" btree (prd_baker_id)
+    "idx_prd_date" btree (prd_date)
+    "idx_prd_item_id" btree (prd_item_id)
+Check constraints:
+    "ch_prd_date" CHECK (prd_date > '2000-01-01'::date AND prd_date <= CURRENT_DATE)
+    "ch_prd_qty" CHECK (prd_qty > 0)
+Foreign-key constraints:
+    "fk_prd_baker" FOREIGN KEY (prd_baker_id) REFERENCES bakers(baker_id) ON UPDATE CASCADE ON DELETE RESTRICT
+    "fk_prd_item" FOREIGN KEY (prd_item_id) REFERENCES items(item_id) ON UPDATE CASCADE ON DELETE RESTRICT
+
+=== Ограничения целостности (кроме NOT NULL) ===
+   таблица   |    ограничение     |     тип     |                                         определение                                         
+-------------+--------------------+-------------+---------------------------------------------------------------------------------------------
+ bakers      | bakers_pkey        | PRIMARY KEY | PRIMARY KEY (baker_id)
+ items       | ch_item_price      | CHECK       | CHECK ((item_price > (0)::numeric))
+ items       | items_pkey         | PRIMARY KEY | PRIMARY KEY (item_id)
+ items       | uq_item_name       | UNIQUE      | UNIQUE (item_name)
+ order_items | ch_oi_qty          | CHECK       | CHECK (((oi_qty > 0) AND (oi_qty <= 100)))
+ order_items | fk_oi_item         | FOREIGN KEY | FOREIGN KEY (oi_item_id) REFERENCES items(item_id) ON UPDATE CASCADE ON DELETE RESTRICT
+ order_items | fk_oi_order        | FOREIGN KEY | FOREIGN KEY (oi_ord_id) REFERENCES orders(ord_id) ON UPDATE CASCADE ON DELETE CASCADE
+ order_items | order_items_pkey   | PRIMARY KEY | PRIMARY KEY (oi_id)
+ order_items | uq_oi_ord_item     | UNIQUE      | UNIQUE (oi_ord_id, oi_item_id)
+ orders      | ch_ord_date        | CHECK       | CHECK (((ord_date > '2000-01-01'::date) AND (ord_date <= CURRENT_DATE)))
+ orders      | orders_pkey        | PRIMARY KEY | PRIMARY KEY (ord_id)
+ production  | ch_prd_date        | CHECK       | CHECK (((prd_date > '2000-01-01'::date) AND (prd_date <= CURRENT_DATE)))
+ production  | ch_prd_qty         | CHECK       | CHECK ((prd_qty > 0))
+ production  | fk_prd_baker       | FOREIGN KEY | FOREIGN KEY (prd_baker_id) REFERENCES bakers(baker_id) ON UPDATE CASCADE ON DELETE RESTRICT
+ production  | fk_prd_item        | FOREIGN KEY | FOREIGN KEY (prd_item_id) REFERENCES items(item_id) ON UPDATE CASCADE ON DELETE RESTRICT
+ production  | production_pkey    | PRIMARY KEY | PRIMARY KEY (prd_id)
+ products    | ch_prod_unit       | CHECK       | CHECK ((prod_unit = ANY (ARRAY['кг'::text, 'г'::text, 'л'::text, 'мл'::text, 'шт'::text])))
+ products    | ch_prod_unit_price | CHECK       | CHECK ((prod_unit_price > (0)::numeric))
+ products    | products_pkey      | PRIMARY KEY | PRIMARY KEY (prod_id)
+ products    | uq_prod_name       | UNIQUE      | UNIQUE (prod_name)
+ recipes     | ch_rec_prod_qty    | CHECK       | CHECK ((rec_prod_qty > (0)::numeric))
+ recipes     | fk_rec_item        | FOREIGN KEY | FOREIGN KEY (rec_item_id) REFERENCES items(item_id) ON UPDATE CASCADE ON DELETE CASCADE
+ recipes     | fk_rec_prod        | FOREIGN KEY | FOREIGN KEY (rec_prod_id) REFERENCES products(prod_id) ON UPDATE CASCADE ON DELETE RESTRICT
+ recipes     | recipes_pkey       | PRIMARY KEY | PRIMARY KEY (rec_id)
+ recipes     | uq_rec_item_prod   | UNIQUE      | UNIQUE (rec_item_id, rec_prod_id)
+(25 rows)
+
+=== Индексы ===
+   таблица   |       индекс        |                                          определение                                          
+-------------+---------------------+-----------------------------------------------------------------------------------------------
+ bakers      | bakers_pkey         | CREATE UNIQUE INDEX bakers_pkey ON public.bakers USING btree (baker_id)
+ bakers      | idx_baker_full_name | CREATE INDEX idx_baker_full_name ON public.bakers USING btree (baker_full_name)
+ items       | idx_item_name       | CREATE INDEX idx_item_name ON public.items USING btree (item_name)
+ items       | items_pkey          | CREATE UNIQUE INDEX items_pkey ON public.items USING btree (item_id)
+ items       | uq_item_name        | CREATE UNIQUE INDEX uq_item_name ON public.items USING btree (item_name)
+ order_items | idx_oi_item_id      | CREATE INDEX idx_oi_item_id ON public.order_items USING btree (oi_item_id)
+ order_items | idx_oi_ord_id       | CREATE INDEX idx_oi_ord_id ON public.order_items USING btree (oi_ord_id)
+ order_items | order_items_pkey    | CREATE UNIQUE INDEX order_items_pkey ON public.order_items USING btree (oi_id)
+ order_items | uq_oi_ord_item      | CREATE UNIQUE INDEX uq_oi_ord_item ON public.order_items USING btree (oi_ord_id, oi_item_id)
+ orders      | idx_ord_date        | CREATE INDEX idx_ord_date ON public.orders USING btree (ord_date)
+ orders      | orders_pkey         | CREATE UNIQUE INDEX orders_pkey ON public.orders USING btree (ord_id)
+ production  | idx_prd_baker_id    | CREATE INDEX idx_prd_baker_id ON public.production USING btree (prd_baker_id)
+ production  | idx_prd_date        | CREATE INDEX idx_prd_date ON public.production USING btree (prd_date)
+ production  | idx_prd_item_id     | CREATE INDEX idx_prd_item_id ON public.production USING btree (prd_item_id)
+ production  | production_pkey     | CREATE UNIQUE INDEX production_pkey ON public.production USING btree (prd_id)
+ products    | idx_prod_name       | CREATE INDEX idx_prod_name ON public.products USING btree (prod_name)
+ products    | products_pkey       | CREATE UNIQUE INDEX products_pkey ON public.products USING btree (prod_id)
+ products    | uq_prod_name        | CREATE UNIQUE INDEX uq_prod_name ON public.products USING btree (prod_name)
+ recipes     | idx_rec_item_id     | CREATE INDEX idx_rec_item_id ON public.recipes USING btree (rec_item_id)
+ recipes     | idx_rec_prod_id     | CREATE INDEX idx_rec_prod_id ON public.recipes USING btree (rec_prod_id)
+ recipes     | recipes_pkey        | CREATE UNIQUE INDEX recipes_pkey ON public.recipes USING btree (rec_id)
+ recipes     | uq_rec_item_prod    | CREATE UNIQUE INDEX uq_rec_item_prod ON public.recipes USING btree (rec_item_id, rec_prod_id)
+(22 rows)
+
+=== Проверка работы ограничений ===
+ № |                        проверка                        |                                         ответ СУБД                                          
+---+--------------------------------------------------------+---------------------------------------------------------------------------------------------
+ 1 | UNIQUE: два изделия с одинаковым наименованием         | повторяющееся значение ключа нарушает ограничение уникальности "uq_item_name"
+ 2 | CHECK: отрицательная цена изделия                      | новая строка в отношении "items" нарушает ограничение-проверку "ch_item_price"
+ 3 | CHECK: недопустимая единица измерения продукта         | новая строка в отношении "products" нарушает ограничение-проверку "ch_prod_unit"
+ 4 | CHECK: дата заказа в будущем                           | новая строка в отношении "orders" нарушает ограничение-проверку "ch_ord_date"
+ 5 | CHECK: нулевое количество изготовленных изделий        | новая строка в отношении "production" нарушает ограничение-проверку "ch_prd_qty"
+ 6 | FOREIGN KEY: позиция ссылается на несуществующий заказ | INSERT или UPDATE в таблице "order_items" нарушает ограничение внешнего ключа "fk_oi_order"
+ 7 | NOT NULL: заказ без адреса клиента                     | значение NULL в столбце "ord_address" отношения "orders" нарушает ограничение NOT NULL
+ 8 | Корректные данные: изделие, заказ и позиция заказа     | Принято
+(8 rows)
+
+=== Количество строк после проверки (таблицы должны остаться пустыми) ===
+   таблица   | строк 
+-------------+-------
+ items       |     0
+ products    |     0
+ bakers      |     0
+ orders      |     0
+ order_items |     0
+ production  |     0
+(6 rows)
+

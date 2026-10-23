@@ -1,0 +1,147 @@
+Pager usage is off.
+BEGIN;
+BEGIN
+SELECT ord_ID, ord_address FROM orders WHERE ord_address LIKE '%Гагрина%';
+ ord_id |         ord_address          
+--------+------------------------------
+     13 | Омск, ул. Гагрина, 7, кв. 16
+(1 row)
+
+UPDATE orders
+SET ord_address = 'Омск, ул. Гагарина, 7, кв. 16'
+WHERE ord_address = 'Омск, ул. Гагрина, 7, кв. 16';
+UPDATE 1
+SELECT ord_ID, ord_address FROM orders WHERE ord_address LIKE '%Гагарина%';
+ ord_id |          ord_address          
+--------+-------------------------------
+      6 | Омск, ул. Гагарина, 7, кв. 16
+     13 | Омск, ул. Гагарина, 7, кв. 16
+(2 rows)
+
+UPDATE orders
+SET ord_delivery_time = '13:15'
+WHERE ord_ID = 14 AND ord_delivery_time IS NULL;
+UPDATE 1
+SELECT * FROM orders WHERE ord_ID = 14;
+ ord_id |  ord_date  | ord_time |         ord_address          | ord_delivery_time 
+--------+------------+----------+------------------------------+-------------------
+     14 | 2026-10-21 | 12:30:00 | Омск, ул. Конева, 32, кв. 54 | 13:15:00
+(1 row)
+
+UPDATE items
+SET item_price = round(item_price * 1.05, 2)
+WHERE item_name = 'Пепперони';
+UPDATE 1
+SELECT * FROM items WHERE item_name = 'Пепперони';
+ item_id | item_name | item_price 
+---------+-----------+------------
+       2 | Пепперони |     577.50
+(1 row)
+
+UPDATE production
+SET prd_qty = 5
+WHERE prd_date = '2026-10-20'
+  AND prd_item_ID = (SELECT item_ID FROM items WHERE item_name = 'Французская пицца');
+UPDATE 1
+SELECT * FROM production WHERE prd_date = '2026-10-20' ORDER BY prd_ID;
+ prd_id | prd_item_id | prd_baker_id |  prd_date  | prd_qty 
+--------+-------------+--------------+------------+---------
+     25 |           1 |            1 | 2026-10-20 |       4
+     26 |           3 |            2 | 2026-10-20 |       5
+     27 |           6 |            3 | 2026-10-20 |       3
+     28 |           7 |            4 | 2026-10-20 |       2
+(4 rows)
+
+DELETE FROM order_items
+WHERE oi_ord_ID = 14
+  AND oi_item_ID = (SELECT item_ID FROM items WHERE item_name = 'Вегетарианская');
+DELETE 1
+SELECT * FROM order_items WHERE oi_ord_ID = 14 ORDER BY oi_ID;
+ oi_id | oi_ord_id | oi_item_id | oi_qty 
+-------+-----------+------------+--------
+    27 |        14 |          3 |      1
+    28 |        14 |          2 |      1
+(2 rows)
+
+INSERT INTO orders (ord_date, ord_time, ord_address)
+VALUES ('2026-10-21', '12:40', 'Тестовый заказ');
+INSERT 0 1
+INSERT INTO order_items (oi_ord_ID, oi_item_ID, oi_qty)
+SELECT ord_ID, 1, 1 FROM orders WHERE ord_address = 'Тестовый заказ';
+INSERT 0 1
+SELECT o.ord_ID, o.ord_address, oi.oi_ID, oi.oi_item_ID, oi.oi_qty
+FROM orders o JOIN order_items oi ON oi.oi_ord_ID = o.ord_ID
+WHERE o.ord_address = 'Тестовый заказ';
+ ord_id |  ord_address   | oi_id | oi_item_id | oi_qty 
+--------+----------------+-------+------------+--------
+     15 | Тестовый заказ |    30 |          1 |      1
+(1 row)
+
+DELETE FROM orders WHERE ord_address = 'Тестовый заказ';
+DELETE 1
+SELECT count(*) AS "позиций без заказа"
+FROM order_items WHERE oi_ord_ID NOT IN (SELECT ord_ID FROM orders);
+ позиций без заказа 
+--------------------
+                  0
+(1 row)
+
+CREATE TEMP TABLE change_tests (
+    test_no  serial,
+    test     text,
+    response text
+);
+CREATE TABLE
+DO $$
+DECLARE
+    t record;
+BEGIN
+    FOR t IN SELECT * FROM (VALUES
+        ('DELETE изделия, которое уже заказывали (fk_oi_item, RESTRICT)',
+         $q$DELETE FROM items WHERE item_name = 'Маргарита'$q$),
+        ('UPDATE: отрицательное количество в позиции заказа (ch_oi_qty)',
+         $q$UPDATE order_items SET oi_qty = -1 WHERE oi_ID = 1$q$),
+        ('INSERT: неизвестная единица измерения (ch_prod_unit)',
+         $q$INSERT INTO products (prod_name, prod_unit, prod_unit_price) VALUES ('Соль', 'пачка', 30.00)$q$),
+        ('INSERT: повторный продукт в рецептуре изделия (uq_rec_item_prod)',
+         $q$INSERT INTO recipes (rec_item_ID, rec_prod_ID, rec_prod_qty) VALUES (1, 1, 0.1)$q$)
+    ) AS v(test, sql) LOOP
+        BEGIN
+            EXECUTE t.sql;
+            RAISE EXCEPTION 'Принято';  -- откат изменений проверочной инструкции
+        EXCEPTION WHEN others THEN
+            INSERT INTO change_tests (test, response) VALUES (t.test, SQLERRM);
+        END;
+    END LOOP;
+END $$;
+DO
+SELECT test_no AS "№", test AS "проверка", response AS "ответ СУБД"
+FROM change_tests ORDER BY test_no;
+ № |                             проверка                             |                                                     ответ СУБД                                                      
+---+------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------------
+ 1 | DELETE изделия, которое уже заказывали (fk_oi_item, RESTRICT)    | UPDATE или DELETE в таблице "items" нарушает ограничение RESTRICT внешнего ключа "fk_oi_item" таблицы "order_items"
+ 2 | UPDATE: отрицательное количество в позиции заказа (ch_oi_qty)    | новая строка в отношении "order_items" нарушает ограничение-проверку "ch_oi_qty"
+ 3 | INSERT: неизвестная единица измерения (ch_prod_unit)             | новая строка в отношении "products" нарушает ограничение-проверку "ch_prod_unit"
+ 4 | INSERT: повторный продукт в рецептуре изделия (uq_rec_item_prod) | повторяющееся значение ключа нарушает ограничение уникальности "uq_rec_item_prod"
+(4 rows)
+
+SELECT 'items' AS "таблица", count(*) AS "строк" FROM items
+UNION ALL SELECT 'products',    count(*) FROM products
+UNION ALL SELECT 'bakers',      count(*) FROM bakers
+UNION ALL SELECT 'recipes',     count(*) FROM recipes
+UNION ALL SELECT 'orders',      count(*) FROM orders
+UNION ALL SELECT 'order_items', count(*) FROM order_items
+UNION ALL SELECT 'production',  count(*) FROM production;
+   таблица   | строк 
+-------------+-------
+ items       |     8
+ products    |    16
+ bakers      |     4
+ recipes     |    50
+ orders      |    14
+ order_items |    28
+ production  |    31
+(7 rows)
+
+COMMIT;
+COMMIT
