@@ -1,0 +1,49 @@
+CREATE VIEW
+CREATE VIEW
+SELECT 8
+SELECT 14
+REFRESH MATERIALIZED VIEW
+REFRESH MATERIALIZED VIEW
+ALTER VIEW
+CREATE VIEW
+DROP VIEW
+BEGIN
+CREATE VIEW
+SELECT 1
+       stage       | menu_price | order_line_amount | item_snapshot | day_snapshot
+-------------------+------------+-------------------+---------------+--------------
+ Исходные значения |     450.00 |            900.00 |       2700.00 |      1477.50
+(1 row)
+
+UPDATE 1
+        stage         | menu_price | order_line_amount | item_snapshot | day_snapshot
+----------------------+------------+-------------------+---------------+--------------
+ После UPDATE таблицы |     460.00 |            920.00 |       2700.00 |      1477.50
+(1 row)
+
+ item_name | item_price
+-----------+------------
+ Маргарита |     465.00
+(1 row)
+
+UPDATE 1
+           stage            | menu_price | order_line_amount | item_snapshot | day_snapshot
+----------------------------+------------+-------------------+---------------+--------------
+ После UPDATE представления |     465.00 |            930.00 |       2700.00 |      1477.50
+(1 row)
+
+ price_in_base_table
+---------------------
+              465.00
+(1 row)
+
+DO
+REFRESH MATERIALIZED VIEW
+REFRESH MATERIALIZED VIEW
+     stage     | menu_price | order_line_amount | item_snapshot | day_snapshot
+---------------+------------+-------------------+---------------+--------------
+ После REFRESH |     465.00 |            930.00 |       2790.00 |      1507.50
+(1 row)
+
+DO
+ROLLBACK
