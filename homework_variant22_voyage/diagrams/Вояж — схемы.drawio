@@ -1,0 +1,1574 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="26.2.2">
+  <diagram id="use-cases" name="Варианты использования">
+    <mxGraphModel dx="1250" dy="850" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1050" pageHeight="605" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="system" value="АИС туристической фирмы «Вояж»" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=top;spacingTop=7;fillColor=none;strokeColor=#111111;fontStyle=1;fontSize=18;" parent="1">
+          <mxGeometry as="geometry" x="170" y="37" width="710" height="530" />
+        </mxCell>
+        <mxCell id="manager" value="Менеджер" vertex="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;fontFamily=Arial;fontSize=17;fillColor=#ffffff;strokeColor=#111111;" parent="1">
+          <mxGeometry as="geometry" x="58" y="96" width="34" height="72" />
+        </mxCell>
+        <mxCell id="guide" value="Сопровождающий" vertex="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;fontFamily=Arial;fontSize=17;fillColor=#ffffff;strokeColor=#111111;" parent="1">
+          <mxGeometry as="geometry" x="58" y="377" width="34" height="72" />
+        </mxCell>
+        <mxCell id="client" value="Клиент" vertex="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;fontFamily=Arial;fontSize=17;fillColor=#ffffff;strokeColor=#111111;" parent="1">
+          <mxGeometry as="geometry" x="958" y="94" width="34" height="72" />
+        </mxCell>
+        <mxCell id="admin" value="Администратор" vertex="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;fontFamily=Arial;fontSize=17;fillColor=#ffffff;strokeColor=#111111;" parent="1">
+          <mxGeometry as="geometry" x="958" y="328" width="34" height="72" />
+        </mxCell>
+        <mxCell id="card" value="Вести карточки клиентов" vertex="1" style="ellipse;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;" parent="1">
+          <mxGeometry as="geometry" x="241.0" y="79.5" width="248" height="65" />
+        </mxCell>
+        <mxCell id="book" value="Оформить заявку" vertex="1" style="ellipse;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;" parent="1">
+          <mxGeometry as="geometry" x="241.0" y="171.5" width="248" height="65" />
+        </mxCell>
+        <mxCell id="staff" value="Назначить сопровождающего" vertex="1" style="ellipse;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;" parent="1">
+          <mxGeometry as="geometry" x="241.0" y="263.5" width="248" height="65" />
+        </mxCell>
+        <mxCell id="group" value="Сформировать список группы" vertex="1" style="ellipse;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;" parent="1">
+          <mxGeometry as="geometry" x="241.0" y="355.5" width="248" height="65" />
+        </mxCell>
+        <mxCell id="trip" value="Смотреть программу выезда" vertex="1" style="ellipse;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;" parent="1">
+          <mxGeometry as="geometry" x="241.0" y="459.5" width="248" height="65" />
+        </mxCell>
+        <mxCell id="offer" value="Получить сведения о поездке" vertex="1" style="ellipse;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;" parent="1">
+          <mxGeometry as="geometry" x="563.0" y="79.5" width="248" height="65" />
+        </mxCell>
+        <mxCell id="apply" value="Подать заявку" vertex="1" style="ellipse;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;" parent="1">
+          <mxGeometry as="geometry" x="563.0" y="171.5" width="248" height="65" />
+        </mxCell>
+        <mxCell id="routes" value="Вести маршруты и отели" vertex="1" style="ellipse;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;" parent="1">
+          <mxGeometry as="geometry" x="563.0" y="263.5" width="248" height="65" />
+        </mxCell>
+        <mxCell id="discount" value="Вести шкалу скидок" vertex="1" style="ellipse;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;" parent="1">
+          <mxGeometry as="geometry" x="563.0" y="355.5" width="248" height="65" />
+        </mxCell>
+        <mxCell id="claim" value="Оформить компенсацию" vertex="1" style="ellipse;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;" parent="1">
+          <mxGeometry as="geometry" x="563.0" y="459.5" width="248" height="65" />
+        </mxCell>
+        <mxCell id="c1" value="" edge="1" parent="1" source="manager" target="card" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;exitX=0.7500;exitY=0.4024;exitPerimeter=0;entryX=0.0000;entryY=0.5000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="192" y="133" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c2" value="" edge="1" parent="1" source="manager" target="book" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;exitX=0.7500;exitY=0.4512;exitPerimeter=0;entryX=0.0000;entryY=0.5000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="190" y="137" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c3" value="" edge="1" parent="1" source="manager" target="staff" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;exitX=0.7500;exitY=0.5000;exitPerimeter=0;entryX=0.0000;entryY=0.5000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="184" y="141" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c4" value="" edge="1" parent="1" source="manager" target="group" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;exitX=0.7500;exitY=0.5488;exitPerimeter=0;entryX=0.0000;entryY=0.5000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="180" y="145" />
+              <mxPoint x="180" y="357" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c5" value="" edge="1" parent="1" source="guide" target="group" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;exitX=0.7500;exitY=0.3902;exitPerimeter=0;entryX=0.0000;entryY=0.5000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="169" y="413" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c6" value="" edge="1" parent="1" source="guide" target="trip" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;exitX=0.7500;exitY=0.4756;exitPerimeter=0;entryX=0.0000;entryY=0.5000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="175" y="420" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c7" value="" edge="1" parent="1" source="client" target="offer" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;exitX=0.2500;exitY=0.4024;exitPerimeter=0;entryX=1.0000;entryY=0.5000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="865" y="131" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c8" value="" edge="1" parent="1" source="client" target="apply" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;exitX=0.2500;exitY=0.4878;exitPerimeter=0;entryX=1.0000;entryY=0.5000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="865" y="138" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c9" value="" edge="1" parent="1" source="admin" target="routes" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;exitX=0.2500;exitY=0.3537;exitPerimeter=0;entryX=1.0000;entryY=0.5000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="866" y="361" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c10" value="" edge="1" parent="1" source="admin" target="discount" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;exitX=0.2500;exitY=0.4390;exitPerimeter=0;entryX=1.0000;entryY=0.5000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="866" y="368" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c11" value="" edge="1" parent="1" source="admin" target="claim" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;exitX=0.2500;exitY=0.5244;exitPerimeter=0;entryX=1.0000;entryY=0.5000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="866" y="375" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="conceptual" name="Концептуальная ER-диаграмма">
+    <mxGraphModel dx="1250" dy="850" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1325" pageHeight="795" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="country" value="Страна" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;" parent="1">
+          <mxGeometry as="geometry" x="35" y="50" width="238" height="62" />
+        </mxCell>
+        <mxCell id="city" value="Город" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;" parent="1">
+          <mxGeometry as="geometry" x="355" y="50" width="238" height="62" />
+        </mxCell>
+        <mxCell id="hotel" value="Отель" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;" parent="1">
+          <mxGeometry as="geometry" x="675" y="50" width="238" height="62" />
+        </mxCell>
+        <mxCell id="route" value="Маршрут" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;" parent="1">
+          <mxGeometry as="geometry" x="35" y="240" width="238" height="62" />
+        </mxCell>
+        <mxCell id="step" value="Пункт маршрута" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;" parent="1">
+          <mxGeometry as="geometry" x="355" y="240" width="238" height="62" />
+        </mxCell>
+        <mxCell id="client" value="Клиент" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;" parent="1">
+          <mxGeometry as="geometry" x="995" y="240" width="238" height="62" />
+        </mxCell>
+        <mxCell id="rep" value="Сопровождающий" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;" parent="1">
+          <mxGeometry as="geometry" x="35" y="460" width="238" height="62" />
+        </mxCell>
+        <mxCell id="trip" value="Выезд" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;" parent="1">
+          <mxGeometry as="geometry" x="355" y="460" width="238" height="62" />
+        </mxCell>
+        <mxCell id="booking" value="Заявка" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;" parent="1">
+          <mxGeometry as="geometry" x="675" y="460" width="238" height="62" />
+        </mxCell>
+        <mxCell id="member" value="Участие в поездке" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;" parent="1">
+          <mxGeometry as="geometry" x="995" y="460" width="238" height="62" />
+        </mxCell>
+        <mxCell id="claim" value="Компенсация" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;" parent="1">
+          <mxGeometry as="geometry" x="995" y="675" width="238" height="62" />
+        </mxCell>
+        <mxCell id="discount" value="Правило скидки" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;" parent="1">
+          <mxGeometry as="geometry" x="675" y="675" width="238" height="62" />
+        </mxCell>
+        <mxCell id="c1" value="" edge="1" parent="1" source="country" target="city" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;exitX=1.0000;exitY=0.5000;exitPerimeter=0;entryX=0.0000;entryY=0.5000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c2" value="1..1" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="269.0" y="57" width="46" height="22" />
+        </mxCell>
+        <mxCell id="c3" value="0..*" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="310.0" y="57" width="46" height="22" />
+        </mxCell>
+        <mxCell id="c4" value="содержит" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="271.5" y="121" width="85" height="22" />
+        </mxCell>
+        <mxCell id="c5" value="" edge="1" parent="1" source="city" target="hotel" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;exitX=1.0000;exitY=0.5000;exitPerimeter=0;entryX=0.0000;entryY=0.5000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c6" value="1..1" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="589.0" y="57" width="46" height="22" />
+        </mxCell>
+        <mxCell id="c7" value="0..*" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="630.0" y="57" width="46" height="22" />
+        </mxCell>
+        <mxCell id="c8" value="содержит" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="591.5" y="121" width="85" height="22" />
+        </mxCell>
+        <mxCell id="c9" value="" edge="1" parent="1" source="country" target="route" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;exitX=0.5000;exitY=1.0000;exitPerimeter=0;entryX=0.5000;entryY=0.0000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c10" value="1..1" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="154.0" y="118" width="46" height="22" />
+        </mxCell>
+        <mxCell id="c11" value="0..*" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="154.0" y="211" width="46" height="22" />
+        </mxCell>
+        <mxCell id="c12" value="определяет" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="159.5" y="162" width="85" height="22" />
+        </mxCell>
+        <mxCell id="c13" value="" edge="1" parent="1" source="city" target="step" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;exitX=0.4412;exitY=1.0000;exitPerimeter=0;entryX=0.4412;entryY=0.0000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c14" value="1..1" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="459.0" y="117" width="46" height="22" />
+        </mxCell>
+        <mxCell id="c15" value="0..*" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="459.0" y="211" width="46" height="22" />
+        </mxCell>
+        <mxCell id="c16" value="включён в" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="461.5" y="159" width="85" height="22" />
+        </mxCell>
+        <mxCell id="c17" value="" edge="1" parent="1" source="route" target="step" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;exitX=1.0000;exitY=0.5000;exitPerimeter=0;entryX=0.0000;entryY=0.5000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c18" value="1..1" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="268.0" y="246" width="46" height="22" />
+        </mxCell>
+        <mxCell id="c19" value="1..*" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="311.0" y="246" width="46" height="22" />
+        </mxCell>
+        <mxCell id="c20" value="включает" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="270.5" y="310" width="85" height="22" />
+        </mxCell>
+        <mxCell id="c21" value="" edge="1" parent="1" source="hotel" target="step" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;exitX=0.4748;exitY=1.0000;exitPerimeter=0;entryX=0.9034;entryY=0.0000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="788" y="189" />
+              <mxPoint x="570" y="189" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c22" value="1..1" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="786.0" y="120" width="46" height="22" />
+        </mxCell>
+        <mxCell id="c23" value="0..*" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="570.0" y="210" width="46" height="22" />
+        </mxCell>
+        <mxCell id="c24" value="принимает" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="654.5" y="166" width="85" height="22" />
+        </mxCell>
+        <mxCell id="c25" value="" edge="1" parent="1" source="route" target="trip" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;exitX=0.5000;exitY=1.0000;exitPerimeter=0;entryX=0.2479;entryY=0.0000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="154" y="379" />
+              <mxPoint x="414" y="379" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c26" value="1..1" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="154.0" y="309" width="46" height="22" />
+        </mxCell>
+        <mxCell id="c27" value="0..*" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="413.0" y="432" width="46" height="22" />
+        </mxCell>
+        <mxCell id="c28" value="проводится" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="229.5" y="352" width="85" height="22" />
+        </mxCell>
+        <mxCell id="c29" value="" edge="1" parent="1" source="rep" target="trip" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;exitX=1.0000;exitY=0.5000;exitPerimeter=0;entryX=0.0000;entryY=0.5000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c30" value="1..1" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="269.0" y="466" width="46" height="22" />
+        </mxCell>
+        <mxCell id="c31" value="0..*" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="310.0" y="466" width="46" height="22" />
+        </mxCell>
+        <mxCell id="c32" value="сопровождает" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="265.0" y="534" width="96" height="22" />
+        </mxCell>
+        <mxCell id="c33" value="" edge="1" parent="1" source="trip" target="booking" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;exitX=1.0000;exitY=0.5000;exitPerimeter=0;entryX=0.0000;entryY=0.5000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c34" value="1..1" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="589.0" y="466" width="46" height="22" />
+        </mxCell>
+        <mxCell id="c35" value="0..*" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="630.0" y="466" width="46" height="22" />
+        </mxCell>
+        <mxCell id="c36" value="принимает" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="590.5" y="534" width="85" height="22" />
+        </mxCell>
+        <mxCell id="c37" value="" edge="1" parent="1" source="booking" target="member" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;exitX=1.0000;exitY=0.5000;exitPerimeter=0;entryX=0.0000;entryY=0.5000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c38" value="1..1" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="908.0" y="466" width="46" height="22" />
+        </mxCell>
+        <mxCell id="c39" value="1..*" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="951.0" y="466" width="46" height="22" />
+        </mxCell>
+        <mxCell id="c40" value="включает" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="910.5" y="534" width="85" height="22" />
+        </mxCell>
+        <mxCell id="c41" value="" edge="1" parent="1" source="client" target="member" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;exitX=0.5000;exitY=1.0000;exitPerimeter=0;entryX=0.5000;entryY=0.0000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c42" value="1..1" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="1113.0" y="309" width="46" height="22" />
+        </mxCell>
+        <mxCell id="c43" value="0..*" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="1115.0" y="431" width="46" height="22" />
+        </mxCell>
+        <mxCell id="c44" value="участвует" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="1117.5" y="366" width="85" height="22" />
+        </mxCell>
+        <mxCell id="c45" value="" edge="1" parent="1" source="member" target="claim" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;exitX=0.5000;exitY=1.0000;exitPerimeter=0;entryX=0.5000;entryY=0.0000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c46" value="1..1" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="1113.0" y="530" width="46" height="22" />
+        </mxCell>
+        <mxCell id="c47" value="0..1" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="1115.0" y="646" width="46" height="22" />
+        </mxCell>
+        <mxCell id="c48" value="порождает" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="1117.5" y="593" width="85" height="22" />
+        </mxCell>
+        <mxCell id="c49" value="" edge="1" parent="1" source="discount" target="booking" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;dashed=1;endArrow=open;endFill=0;exitX=0.5000;exitY=0.0000;exitPerimeter=0;entryX=0.5000;entryY=1.0000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c50" value="определяет скидку" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="816.0" y="591" width="136" height="22" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="logical" name="Логическая модель (3НФ)">
+    <mxGraphModel dx="1250" dy="850" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1340" pageHeight="1030" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="country" value="country" vertex="1" style="swimlane;html=0;startSize=26;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;fontStyle=1;align=center;" parent="1">
+          <mxGeometry as="geometry" x="27" y="31" width="277" height="70" />
+        </mxCell>
+        <mxCell id="c1" value="" vertex="1" style="shape=line;html=0;strokeColor=#111111;direction=south;" parent="country">
+          <mxGeometry as="geometry" x="49" y="26" width="2" height="44" />
+        </mxCell>
+        <mxCell id="c2" value="&lt;b&gt;PK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="country">
+          <mxGeometry as="geometry" x="5" y="26" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c3" value="&lt;u&gt;country_id&lt;/u&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="country">
+          <mxGeometry as="geometry" x="57" y="26" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c4" value="&lt;b&gt;UQ&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="country">
+          <mxGeometry as="geometry" x="5" y="48" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c5" value="name" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="country">
+          <mxGeometry as="geometry" x="57" y="48" width="217" height="22" />
+        </mxCell>
+        <mxCell id="city" value="city" vertex="1" style="swimlane;html=0;startSize=26;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;fontStyle=1;align=center;" parent="1">
+          <mxGeometry as="geometry" x="357" y="31" width="277" height="92" />
+        </mxCell>
+        <mxCell id="c6" value="" vertex="1" style="shape=line;html=0;strokeColor=#111111;direction=south;" parent="city">
+          <mxGeometry as="geometry" x="49" y="26" width="2" height="66" />
+        </mxCell>
+        <mxCell id="c7" value="&lt;b&gt;PK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="city">
+          <mxGeometry as="geometry" x="5" y="26" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c8" value="&lt;u&gt;city_id&lt;/u&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="city">
+          <mxGeometry as="geometry" x="57" y="26" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c9" value="&lt;b&gt;FK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="city">
+          <mxGeometry as="geometry" x="5" y="48" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c10" value="country_id" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="city">
+          <mxGeometry as="geometry" x="57" y="48" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c11" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="city">
+          <mxGeometry as="geometry" x="5" y="70" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c12" value="name" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="city">
+          <mxGeometry as="geometry" x="57" y="70" width="217" height="22" />
+        </mxCell>
+        <mxCell id="hotel" value="hotel" vertex="1" style="swimlane;html=0;startSize=26;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;fontStyle=1;align=center;" parent="1">
+          <mxGeometry as="geometry" x="687" y="31" width="277" height="114" />
+        </mxCell>
+        <mxCell id="c13" value="" vertex="1" style="shape=line;html=0;strokeColor=#111111;direction=south;" parent="hotel">
+          <mxGeometry as="geometry" x="49" y="26" width="2" height="88" />
+        </mxCell>
+        <mxCell id="c14" value="&lt;b&gt;PK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="hotel">
+          <mxGeometry as="geometry" x="5" y="26" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c15" value="&lt;u&gt;hotel_id&lt;/u&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="hotel">
+          <mxGeometry as="geometry" x="57" y="26" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c16" value="&lt;b&gt;FK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="hotel">
+          <mxGeometry as="geometry" x="5" y="48" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c17" value="city_id" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="hotel">
+          <mxGeometry as="geometry" x="57" y="48" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c18" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="hotel">
+          <mxGeometry as="geometry" x="5" y="70" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c19" value="name" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="hotel">
+          <mxGeometry as="geometry" x="57" y="70" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c20" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="hotel">
+          <mxGeometry as="geometry" x="5" y="92" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c21" value="stars" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="hotel">
+          <mxGeometry as="geometry" x="57" y="92" width="217" height="22" />
+        </mxCell>
+        <mxCell id="route" value="route" vertex="1" style="swimlane;html=0;startSize=26;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;fontStyle=1;align=center;" parent="1">
+          <mxGeometry as="geometry" x="27" y="232" width="277" height="136" />
+        </mxCell>
+        <mxCell id="c22" value="" vertex="1" style="shape=line;html=0;strokeColor=#111111;direction=south;" parent="route">
+          <mxGeometry as="geometry" x="49" y="26" width="2" height="110" />
+        </mxCell>
+        <mxCell id="c23" value="&lt;b&gt;PK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="route">
+          <mxGeometry as="geometry" x="5" y="26" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c24" value="&lt;u&gt;route_id&lt;/u&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="route">
+          <mxGeometry as="geometry" x="57" y="26" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c25" value="&lt;b&gt;FK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="route">
+          <mxGeometry as="geometry" x="5" y="48" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c26" value="country_id" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="route">
+          <mxGeometry as="geometry" x="57" y="48" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c27" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="route">
+          <mxGeometry as="geometry" x="5" y="70" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c28" value="name" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="route">
+          <mxGeometry as="geometry" x="57" y="70" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c29" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="route">
+          <mxGeometry as="geometry" x="5" y="92" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c30" value="duration_days" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="route">
+          <mxGeometry as="geometry" x="57" y="92" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c31" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="route">
+          <mxGeometry as="geometry" x="5" y="114" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c32" value="price" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="route">
+          <mxGeometry as="geometry" x="57" y="114" width="217" height="22" />
+        </mxCell>
+        <mxCell id="step" value="route_step" vertex="1" style="swimlane;html=0;startSize=26;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;fontStyle=1;align=center;" parent="1">
+          <mxGeometry as="geometry" x="357" y="232" width="277" height="158" />
+        </mxCell>
+        <mxCell id="c33" value="" vertex="1" style="shape=line;html=0;strokeColor=#111111;direction=south;" parent="step">
+          <mxGeometry as="geometry" x="49" y="26" width="2" height="132" />
+        </mxCell>
+        <mxCell id="c34" value="&lt;b&gt;PK/FK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="5" y="26" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c35" value="&lt;u&gt;route_id&lt;/u&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="57" y="26" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c36" value="&lt;b&gt;PK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="5" y="48" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c37" value="&lt;u&gt;step_no&lt;/u&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="57" y="48" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c38" value="&lt;b&gt;FK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="5" y="70" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c39" value="hotel_id" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="57" y="70" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c40" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="5" y="92" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c41" value="arrival_offset" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="57" y="92" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c42" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="5" y="114" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c43" value="departure_offset" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="57" y="114" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c44" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="5" y="136" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c45" value="excursion" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="57" y="136" width="217" height="22" />
+        </mxCell>
+        <mxCell id="client" value="client" vertex="1" style="swimlane;html=0;startSize=26;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;fontStyle=1;align=center;" parent="1">
+          <mxGeometry as="geometry" x="1017" y="100" width="277" height="290" />
+        </mxCell>
+        <mxCell id="c46" value="" vertex="1" style="shape=line;html=0;strokeColor=#111111;direction=south;" parent="client">
+          <mxGeometry as="geometry" x="49" y="26" width="2" height="264" />
+        </mxCell>
+        <mxCell id="c47" value="&lt;b&gt;PK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="5" y="26" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c48" value="&lt;u&gt;client_id&lt;/u&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="57" y="26" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c49" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="5" y="48" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c50" value="last_name" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="57" y="48" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c51" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="5" y="70" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c52" value="first_name" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="57" y="70" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c53" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="5" y="92" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c54" value="patronymic" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="57" y="92" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c55" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="5" y="114" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c56" value="birth_date" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="57" y="114" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c57" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="5" y="136" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c58" value="doc_type" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="57" y="136" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c59" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="5" y="158" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c60" value="doc_series" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="57" y="158" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c61" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="5" y="180" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c62" value="doc_number" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="57" y="180" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c63" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="5" y="202" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c64" value="doc_issued_on" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="57" y="202" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c65" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="5" y="224" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c66" value="doc_issuer" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="57" y="224" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c67" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="5" y="246" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c68" value="photo" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="57" y="246" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c69" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="5" y="268" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c70" value="has_foreign_passport" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="57" y="268" width="217" height="22" />
+        </mxCell>
+        <mxCell id="discount" value="discount_rule" vertex="1" style="swimlane;html=0;startSize=26;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;fontStyle=1;align=center;" parent="1">
+          <mxGeometry as="geometry" x="687" y="282" width="277" height="70" />
+        </mxCell>
+        <mxCell id="c71" value="" vertex="1" style="shape=line;html=0;strokeColor=#111111;direction=south;" parent="discount">
+          <mxGeometry as="geometry" x="49" y="26" width="2" height="44" />
+        </mxCell>
+        <mxCell id="c72" value="&lt;b&gt;PK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="discount">
+          <mxGeometry as="geometry" x="5" y="26" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c73" value="&lt;u&gt;min_travelers&lt;/u&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="discount">
+          <mxGeometry as="geometry" x="57" y="26" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c74" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="discount">
+          <mxGeometry as="geometry" x="5" y="48" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c75" value="percent" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="discount">
+          <mxGeometry as="geometry" x="57" y="48" width="217" height="22" />
+        </mxCell>
+        <mxCell id="rep" value="representative" vertex="1" style="swimlane;html=0;startSize=26;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;fontStyle=1;align=center;" parent="1">
+          <mxGeometry as="geometry" x="27" y="569" width="277" height="136" />
+        </mxCell>
+        <mxCell id="c76" value="" vertex="1" style="shape=line;html=0;strokeColor=#111111;direction=south;" parent="rep">
+          <mxGeometry as="geometry" x="49" y="26" width="2" height="110" />
+        </mxCell>
+        <mxCell id="c77" value="&lt;b&gt;PK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="rep">
+          <mxGeometry as="geometry" x="5" y="26" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c78" value="&lt;u&gt;representative_id&lt;/u&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="rep">
+          <mxGeometry as="geometry" x="57" y="26" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c79" value="&lt;b&gt;UQ&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="rep">
+          <mxGeometry as="geometry" x="5" y="48" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c80" value="employee_code" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="rep">
+          <mxGeometry as="geometry" x="57" y="48" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c81" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="rep">
+          <mxGeometry as="geometry" x="5" y="70" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c82" value="last_name" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="rep">
+          <mxGeometry as="geometry" x="57" y="70" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c83" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="rep">
+          <mxGeometry as="geometry" x="5" y="92" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c84" value="first_name" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="rep">
+          <mxGeometry as="geometry" x="57" y="92" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c85" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="rep">
+          <mxGeometry as="geometry" x="5" y="114" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c86" value="patronymic" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="rep">
+          <mxGeometry as="geometry" x="57" y="114" width="217" height="22" />
+        </mxCell>
+        <mxCell id="trip" value="trip" vertex="1" style="swimlane;html=0;startSize=26;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;fontStyle=1;align=center;" parent="1">
+          <mxGeometry as="geometry" x="357" y="569" width="277" height="180" />
+        </mxCell>
+        <mxCell id="c87" value="" vertex="1" style="shape=line;html=0;strokeColor=#111111;direction=south;" parent="trip">
+          <mxGeometry as="geometry" x="49" y="26" width="2" height="154" />
+        </mxCell>
+        <mxCell id="c88" value="&lt;b&gt;PK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="5" y="26" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c89" value="&lt;u&gt;trip_id&lt;/u&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="57" y="26" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c90" value="&lt;b&gt;FK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="5" y="48" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c91" value="route_id" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="57" y="48" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c92" value="&lt;b&gt;FK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="5" y="70" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c93" value="representative_id" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="57" y="70" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c94" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="5" y="92" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c95" value="departure_date" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="57" y="92" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c96" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="5" y="114" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c97" value="capacity" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="57" y="114" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c98" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="5" y="136" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c99" value="group_size" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="57" y="136" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c100" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="5" y="158" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c101" value="finalized" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="57" y="158" width="217" height="22" />
+        </mxCell>
+        <mxCell id="booking" value="booking" vertex="1" style="swimlane;html=0;startSize=26;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;fontStyle=1;align=center;" parent="1">
+          <mxGeometry as="geometry" x="687" y="569" width="277" height="158" />
+        </mxCell>
+        <mxCell id="c102" value="" vertex="1" style="shape=line;html=0;strokeColor=#111111;direction=south;" parent="booking">
+          <mxGeometry as="geometry" x="49" y="26" width="2" height="132" />
+        </mxCell>
+        <mxCell id="c103" value="&lt;b&gt;PK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="booking">
+          <mxGeometry as="geometry" x="5" y="26" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c104" value="&lt;u&gt;booking_id&lt;/u&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="booking">
+          <mxGeometry as="geometry" x="57" y="26" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c105" value="&lt;b&gt;FK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="booking">
+          <mxGeometry as="geometry" x="5" y="48" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c106" value="trip_id" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="booking">
+          <mxGeometry as="geometry" x="57" y="48" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c107" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="booking">
+          <mxGeometry as="geometry" x="5" y="70" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c108" value="party_size" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="booking">
+          <mxGeometry as="geometry" x="57" y="70" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c109" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="booking">
+          <mxGeometry as="geometry" x="5" y="92" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c110" value="catalog_price" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="booking">
+          <mxGeometry as="geometry" x="57" y="92" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c111" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="booking">
+          <mxGeometry as="geometry" x="5" y="114" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c112" value="discount_percent" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="booking">
+          <mxGeometry as="geometry" x="57" y="114" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c113" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="booking">
+          <mxGeometry as="geometry" x="5" y="136" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c114" value="booked_at" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="booking">
+          <mxGeometry as="geometry" x="57" y="136" width="217" height="22" />
+        </mxCell>
+        <mxCell id="member" value="booking_traveler" vertex="1" style="swimlane;html=0;startSize=26;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;fontStyle=1;align=center;" parent="1">
+          <mxGeometry as="geometry" x="1017" y="569" width="277" height="92" />
+        </mxCell>
+        <mxCell id="c115" value="" vertex="1" style="shape=line;html=0;strokeColor=#111111;direction=south;" parent="member">
+          <mxGeometry as="geometry" x="49" y="26" width="2" height="66" />
+        </mxCell>
+        <mxCell id="c116" value="&lt;b&gt;PK/FK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="member">
+          <mxGeometry as="geometry" x="5" y="26" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c117" value="&lt;u&gt;booking_id&lt;/u&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="member">
+          <mxGeometry as="geometry" x="57" y="26" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c118" value="&lt;b&gt;PK/FK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="member">
+          <mxGeometry as="geometry" x="5" y="48" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c119" value="&lt;u&gt;client_id&lt;/u&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="member">
+          <mxGeometry as="geometry" x="57" y="48" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c120" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="member">
+          <mxGeometry as="geometry" x="5" y="70" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c121" value="agreed_compensation" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="member">
+          <mxGeometry as="geometry" x="57" y="70" width="217" height="22" />
+        </mxCell>
+        <mxCell id="claim" value="claim" vertex="1" style="swimlane;html=0;startSize=26;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;fontStyle=1;align=center;" parent="1">
+          <mxGeometry as="geometry" x="1017" y="831" width="277" height="180" />
+        </mxCell>
+        <mxCell id="c122" value="" vertex="1" style="shape=line;html=0;strokeColor=#111111;direction=south;" parent="claim">
+          <mxGeometry as="geometry" x="49" y="26" width="2" height="154" />
+        </mxCell>
+        <mxCell id="c123" value="&lt;b&gt;PK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="5" y="26" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c124" value="&lt;u&gt;claim_id&lt;/u&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="57" y="26" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c125" value="&lt;b&gt;FK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="5" y="48" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c126" value="booking_id" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="57" y="48" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c127" value="&lt;b&gt;FK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="5" y="70" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c128" value="client_id" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="57" y="70" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c129" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="5" y="92" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c130" value="reason" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="57" y="92" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c131" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="5" y="114" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c132" value="claimed_on" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="57" y="114" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c133" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="5" y="136" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c134" value="paid_on" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="57" y="136" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c135" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="5" y="158" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c136" value="amount" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="57" y="158" width="217" height="22" />
+        </mxCell>
+        <mxCell id="c137" value="" edge="1" parent="1" source="country" target="city" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=15;endSize=15;exitX=1.0000;exitY=0.5429;exitPerimeter=0;entryX=0.0000;entryY=0.4130;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c138" value="" edge="1" parent="1" source="city" target="hotel" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=15;endSize=15;exitX=1.0000;exitY=0.4130;exitPerimeter=0;entryX=0.0000;entryY=0.3333;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c139" value="" edge="1" parent="1" source="country" target="route" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=15;endSize=15;exitX=0.4982;exitY=1.0000;exitPerimeter=0;entryX=0.4982;entryY=0.0000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c140" value="" edge="1" parent="1" source="route" target="step" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=15;endSize=15;exitX=1.0000;exitY=0.3603;exitPerimeter=0;entryX=0.0000;entryY=0.3101;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c141" value="" edge="1" parent="1" source="hotel" target="step" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=15;endSize=15;exitX=0.3863;exitY=1.0000;exitPerimeter=0;entryX=0.9134;entryY=0.0000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="794" y="192" />
+              <mxPoint x="610" y="192" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c142" value="" edge="1" parent="1" source="route" target="trip" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=15;endSize=15;exitX=0.4982;exitY=1.0000;exitPerimeter=0;entryX=0.2455;entryY=0.0000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="165" y="493" />
+              <mxPoint x="425" y="493" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c143" value="" edge="1" parent="1" source="rep" target="trip" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=15;endSize=15;exitX=1.0000;exitY=0.3382;exitPerimeter=0;entryX=0.0000;entryY=0.2556;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c144" value="" edge="1" parent="1" source="trip" target="booking" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=15;endSize=15;exitX=1.0000;exitY=0.2556;exitPerimeter=0;entryX=0.0000;entryY=0.2911;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c145" value="" edge="1" parent="1" source="booking" target="member" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;startArrow=ERmandOne;endArrow=ERoneToMany;startSize=15;endSize=15;exitX=1.0000;exitY=0.2911;exitPerimeter=0;entryX=0.0000;entryY=0.5000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c146" value="" edge="1" parent="1" source="client" target="member" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=15;endSize=15;exitX=0.4982;exitY=1.0000;exitPerimeter=0;entryX=0.4982;entryY=0.0000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c147" value="" edge="1" parent="1" source="member" target="claim" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;startArrow=ERmandOne;endArrow=ERzeroToOne;startSize=15;endSize=15;exitX=0.4982;exitY=1.0000;exitPerimeter=0;entryX=0.4982;entryY=0.0000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c148" value="Нотация Мартина. PK — первичный ключ; FK — внешний ключ; UQ — уникальный ключ." vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="250.0" y="943" width="800" height="22" />
+        </mxCell>
+        <mxCell id="c149" value="Город и страна пункта определяются через отель и его город." vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="275.0" y="968" width="750" height="22" />
+        </mxCell>
+        <mxCell id="c150" value="Цена участия вычисляется из условий заявки; процент скидки сохраняется в заявке." vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="200.0" y="993" width="900" height="22" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="physical" name="Физическая схема PostgreSQL">
+    <mxGraphModel dx="1250" dy="850" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1340" pageHeight="1030" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="country" value="country" vertex="1" style="swimlane;html=0;startSize=26;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;fontStyle=1;align=center;" parent="1">
+          <mxGeometry as="geometry" x="27" y="31" width="277" height="70" />
+        </mxCell>
+        <mxCell id="c1" value="" vertex="1" style="shape=line;html=0;strokeColor=#111111;direction=south;" parent="country">
+          <mxGeometry as="geometry" x="49" y="26" width="2" height="44" />
+        </mxCell>
+        <mxCell id="c2" value="&lt;b&gt;PK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="country">
+          <mxGeometry as="geometry" x="5" y="26" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c3" value="&lt;u&gt;country_id&lt;/u&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="country">
+          <mxGeometry as="geometry" x="57" y="26" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c4" value="bigint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="country">
+          <mxGeometry as="geometry" x="194" y="26" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c5" value="&lt;b&gt;UQ&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="country">
+          <mxGeometry as="geometry" x="5" y="48" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c6" value="name" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="country">
+          <mxGeometry as="geometry" x="57" y="48" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c7" value="text" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="country">
+          <mxGeometry as="geometry" x="194" y="48" width="82" height="22" />
+        </mxCell>
+        <mxCell id="city" value="city" vertex="1" style="swimlane;html=0;startSize=26;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;fontStyle=1;align=center;" parent="1">
+          <mxGeometry as="geometry" x="357" y="31" width="277" height="92" />
+        </mxCell>
+        <mxCell id="c8" value="" vertex="1" style="shape=line;html=0;strokeColor=#111111;direction=south;" parent="city">
+          <mxGeometry as="geometry" x="49" y="26" width="2" height="66" />
+        </mxCell>
+        <mxCell id="c9" value="&lt;b&gt;PK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="city">
+          <mxGeometry as="geometry" x="5" y="26" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c10" value="&lt;u&gt;city_id&lt;/u&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="city">
+          <mxGeometry as="geometry" x="57" y="26" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c11" value="bigint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="city">
+          <mxGeometry as="geometry" x="194" y="26" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c12" value="&lt;b&gt;FK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="city">
+          <mxGeometry as="geometry" x="5" y="48" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c13" value="country_id" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="city">
+          <mxGeometry as="geometry" x="57" y="48" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c14" value="bigint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="city">
+          <mxGeometry as="geometry" x="194" y="48" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c15" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="city">
+          <mxGeometry as="geometry" x="5" y="70" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c16" value="name" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="city">
+          <mxGeometry as="geometry" x="57" y="70" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c17" value="text" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="city">
+          <mxGeometry as="geometry" x="194" y="70" width="82" height="22" />
+        </mxCell>
+        <mxCell id="hotel" value="hotel" vertex="1" style="swimlane;html=0;startSize=26;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;fontStyle=1;align=center;" parent="1">
+          <mxGeometry as="geometry" x="687" y="31" width="277" height="114" />
+        </mxCell>
+        <mxCell id="c18" value="" vertex="1" style="shape=line;html=0;strokeColor=#111111;direction=south;" parent="hotel">
+          <mxGeometry as="geometry" x="49" y="26" width="2" height="88" />
+        </mxCell>
+        <mxCell id="c19" value="&lt;b&gt;PK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="hotel">
+          <mxGeometry as="geometry" x="5" y="26" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c20" value="&lt;u&gt;hotel_id&lt;/u&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="hotel">
+          <mxGeometry as="geometry" x="57" y="26" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c21" value="bigint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="hotel">
+          <mxGeometry as="geometry" x="194" y="26" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c22" value="&lt;b&gt;FK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="hotel">
+          <mxGeometry as="geometry" x="5" y="48" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c23" value="city_id" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="hotel">
+          <mxGeometry as="geometry" x="57" y="48" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c24" value="bigint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="hotel">
+          <mxGeometry as="geometry" x="194" y="48" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c25" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="hotel">
+          <mxGeometry as="geometry" x="5" y="70" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c26" value="name" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="hotel">
+          <mxGeometry as="geometry" x="57" y="70" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c27" value="text" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="hotel">
+          <mxGeometry as="geometry" x="194" y="70" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c28" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="hotel">
+          <mxGeometry as="geometry" x="5" y="92" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c29" value="stars" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="hotel">
+          <mxGeometry as="geometry" x="57" y="92" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c30" value="smallint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="hotel">
+          <mxGeometry as="geometry" x="194" y="92" width="82" height="22" />
+        </mxCell>
+        <mxCell id="route" value="route" vertex="1" style="swimlane;html=0;startSize=26;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;fontStyle=1;align=center;" parent="1">
+          <mxGeometry as="geometry" x="27" y="232" width="277" height="136" />
+        </mxCell>
+        <mxCell id="c31" value="" vertex="1" style="shape=line;html=0;strokeColor=#111111;direction=south;" parent="route">
+          <mxGeometry as="geometry" x="49" y="26" width="2" height="110" />
+        </mxCell>
+        <mxCell id="c32" value="&lt;b&gt;PK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="route">
+          <mxGeometry as="geometry" x="5" y="26" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c33" value="&lt;u&gt;route_id&lt;/u&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="route">
+          <mxGeometry as="geometry" x="57" y="26" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c34" value="bigint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="route">
+          <mxGeometry as="geometry" x="194" y="26" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c35" value="&lt;b&gt;FK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="route">
+          <mxGeometry as="geometry" x="5" y="48" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c36" value="country_id" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="route">
+          <mxGeometry as="geometry" x="57" y="48" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c37" value="bigint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="route">
+          <mxGeometry as="geometry" x="194" y="48" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c38" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="route">
+          <mxGeometry as="geometry" x="5" y="70" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c39" value="name" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="route">
+          <mxGeometry as="geometry" x="57" y="70" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c40" value="text" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="route">
+          <mxGeometry as="geometry" x="194" y="70" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c41" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="route">
+          <mxGeometry as="geometry" x="5" y="92" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c42" value="duration_days" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="route">
+          <mxGeometry as="geometry" x="57" y="92" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c43" value="smallint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="route">
+          <mxGeometry as="geometry" x="194" y="92" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c44" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="route">
+          <mxGeometry as="geometry" x="5" y="114" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c45" value="price" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="route">
+          <mxGeometry as="geometry" x="57" y="114" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c46" value="numeric(12,2)" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="route">
+          <mxGeometry as="geometry" x="194" y="114" width="82" height="22" />
+        </mxCell>
+        <mxCell id="step" value="route_step" vertex="1" style="swimlane;html=0;startSize=26;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;fontStyle=1;align=center;" parent="1">
+          <mxGeometry as="geometry" x="357" y="232" width="277" height="202" />
+        </mxCell>
+        <mxCell id="c47" value="" vertex="1" style="shape=line;html=0;strokeColor=#111111;direction=south;" parent="step">
+          <mxGeometry as="geometry" x="49" y="26" width="2" height="176" />
+        </mxCell>
+        <mxCell id="c48" value="&lt;b&gt;PK/FK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="5" y="26" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c49" value="&lt;u&gt;route_id&lt;/u&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="57" y="26" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c50" value="bigint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="194" y="26" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c51" value="&lt;b&gt;PK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="5" y="48" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c52" value="&lt;u&gt;step_no&lt;/u&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="57" y="48" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c53" value="smallint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="194" y="48" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c54" value="&lt;b&gt;FK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="5" y="70" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c55" value="country_id" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="57" y="70" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c56" value="bigint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="194" y="70" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c57" value="&lt;b&gt;FK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="5" y="92" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c58" value="city_id" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="57" y="92" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c59" value="bigint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="194" y="92" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c60" value="&lt;b&gt;FK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="5" y="114" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c61" value="hotel_id" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="57" y="114" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c62" value="bigint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="194" y="114" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c63" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="5" y="136" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c64" value="arrival_offset" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="57" y="136" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c65" value="smallint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="194" y="136" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c66" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="5" y="158" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c67" value="departure_offset" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="57" y="158" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c68" value="smallint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="194" y="158" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c69" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="5" y="180" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c70" value="excursion" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="57" y="180" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c71" value="text" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="step">
+          <mxGeometry as="geometry" x="194" y="180" width="82" height="22" />
+        </mxCell>
+        <mxCell id="client" value="client" vertex="1" style="swimlane;html=0;startSize=26;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;fontStyle=1;align=center;" parent="1">
+          <mxGeometry as="geometry" x="1017" y="100" width="277" height="290" />
+        </mxCell>
+        <mxCell id="c72" value="" vertex="1" style="shape=line;html=0;strokeColor=#111111;direction=south;" parent="client">
+          <mxGeometry as="geometry" x="49" y="26" width="2" height="264" />
+        </mxCell>
+        <mxCell id="c73" value="&lt;b&gt;PK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="5" y="26" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c74" value="&lt;u&gt;client_id&lt;/u&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="57" y="26" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c75" value="bigint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="194" y="26" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c76" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="5" y="48" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c77" value="last_name" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="57" y="48" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c78" value="text" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="194" y="48" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c79" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="5" y="70" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c80" value="first_name" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="57" y="70" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c81" value="text" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="194" y="70" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c82" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="5" y="92" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c83" value="patronymic" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="57" y="92" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c84" value="text" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="194" y="92" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c85" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="5" y="114" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c86" value="birth_date" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="57" y="114" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c87" value="date" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="194" y="114" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c88" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="5" y="136" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c89" value="doc_type" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="57" y="136" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c90" value="text" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="194" y="136" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c91" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="5" y="158" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c92" value="doc_series" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="57" y="158" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c93" value="text" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="194" y="158" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c94" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="5" y="180" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c95" value="doc_number" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="57" y="180" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c96" value="text" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="194" y="180" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c97" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="5" y="202" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c98" value="doc_issued_on" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="57" y="202" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c99" value="date" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="194" y="202" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c100" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="5" y="224" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c101" value="doc_issuer" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="57" y="224" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c102" value="text" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="194" y="224" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c103" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="5" y="246" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c104" value="photo" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="57" y="246" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c105" value="bytea" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="194" y="246" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c106" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="5" y="268" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c107" value="has_foreign_passport" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="57" y="268" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c108" value="boolean" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="client">
+          <mxGeometry as="geometry" x="194" y="268" width="82" height="22" />
+        </mxCell>
+        <mxCell id="discount" value="discount_rule" vertex="1" style="swimlane;html=0;startSize=26;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;fontStyle=1;align=center;" parent="1">
+          <mxGeometry as="geometry" x="687" y="282" width="277" height="70" />
+        </mxCell>
+        <mxCell id="c109" value="" vertex="1" style="shape=line;html=0;strokeColor=#111111;direction=south;" parent="discount">
+          <mxGeometry as="geometry" x="49" y="26" width="2" height="44" />
+        </mxCell>
+        <mxCell id="c110" value="&lt;b&gt;PK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="discount">
+          <mxGeometry as="geometry" x="5" y="26" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c111" value="&lt;u&gt;min_travelers&lt;/u&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="discount">
+          <mxGeometry as="geometry" x="57" y="26" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c112" value="smallint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="discount">
+          <mxGeometry as="geometry" x="194" y="26" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c113" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="discount">
+          <mxGeometry as="geometry" x="5" y="48" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c114" value="percent" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="discount">
+          <mxGeometry as="geometry" x="57" y="48" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c115" value="numeric(5,2)" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="discount">
+          <mxGeometry as="geometry" x="194" y="48" width="82" height="22" />
+        </mxCell>
+        <mxCell id="rep" value="representative" vertex="1" style="swimlane;html=0;startSize=26;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;fontStyle=1;align=center;" parent="1">
+          <mxGeometry as="geometry" x="27" y="569" width="277" height="136" />
+        </mxCell>
+        <mxCell id="c116" value="" vertex="1" style="shape=line;html=0;strokeColor=#111111;direction=south;" parent="rep">
+          <mxGeometry as="geometry" x="49" y="26" width="2" height="110" />
+        </mxCell>
+        <mxCell id="c117" value="&lt;b&gt;PK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="rep">
+          <mxGeometry as="geometry" x="5" y="26" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c118" value="&lt;u&gt;representative_id&lt;/u&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="rep">
+          <mxGeometry as="geometry" x="57" y="26" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c119" value="bigint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="rep">
+          <mxGeometry as="geometry" x="194" y="26" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c120" value="&lt;b&gt;UQ&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="rep">
+          <mxGeometry as="geometry" x="5" y="48" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c121" value="employee_code" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="rep">
+          <mxGeometry as="geometry" x="57" y="48" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c122" value="text" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="rep">
+          <mxGeometry as="geometry" x="194" y="48" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c123" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="rep">
+          <mxGeometry as="geometry" x="5" y="70" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c124" value="last_name" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="rep">
+          <mxGeometry as="geometry" x="57" y="70" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c125" value="text" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="rep">
+          <mxGeometry as="geometry" x="194" y="70" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c126" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="rep">
+          <mxGeometry as="geometry" x="5" y="92" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c127" value="first_name" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="rep">
+          <mxGeometry as="geometry" x="57" y="92" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c128" value="text" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="rep">
+          <mxGeometry as="geometry" x="194" y="92" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c129" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="rep">
+          <mxGeometry as="geometry" x="5" y="114" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c130" value="patronymic" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="rep">
+          <mxGeometry as="geometry" x="57" y="114" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c131" value="text" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="rep">
+          <mxGeometry as="geometry" x="194" y="114" width="82" height="22" />
+        </mxCell>
+        <mxCell id="trip" value="trip" vertex="1" style="swimlane;html=0;startSize=26;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;fontStyle=1;align=center;" parent="1">
+          <mxGeometry as="geometry" x="357" y="569" width="277" height="180" />
+        </mxCell>
+        <mxCell id="c132" value="" vertex="1" style="shape=line;html=0;strokeColor=#111111;direction=south;" parent="trip">
+          <mxGeometry as="geometry" x="49" y="26" width="2" height="154" />
+        </mxCell>
+        <mxCell id="c133" value="&lt;b&gt;PK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="5" y="26" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c134" value="&lt;u&gt;trip_id&lt;/u&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="57" y="26" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c135" value="bigint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="194" y="26" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c136" value="&lt;b&gt;FK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="5" y="48" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c137" value="route_id" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="57" y="48" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c138" value="bigint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="194" y="48" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c139" value="&lt;b&gt;FK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="5" y="70" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c140" value="representative_id" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="57" y="70" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c141" value="bigint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="194" y="70" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c142" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="5" y="92" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c143" value="departure_date" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="57" y="92" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c144" value="date" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="194" y="92" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c145" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="5" y="114" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c146" value="capacity" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="57" y="114" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c147" value="smallint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="194" y="114" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c148" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="5" y="136" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c149" value="group_size" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="57" y="136" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c150" value="smallint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="194" y="136" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c151" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="5" y="158" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c152" value="finalized" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="57" y="158" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c153" value="boolean" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="trip">
+          <mxGeometry as="geometry" x="194" y="158" width="82" height="22" />
+        </mxCell>
+        <mxCell id="booking" value="booking" vertex="1" style="swimlane;html=0;startSize=26;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;fontStyle=1;align=center;" parent="1">
+          <mxGeometry as="geometry" x="687" y="569" width="277" height="158" />
+        </mxCell>
+        <mxCell id="c154" value="" vertex="1" style="shape=line;html=0;strokeColor=#111111;direction=south;" parent="booking">
+          <mxGeometry as="geometry" x="49" y="26" width="2" height="132" />
+        </mxCell>
+        <mxCell id="c155" value="&lt;b&gt;PK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="booking">
+          <mxGeometry as="geometry" x="5" y="26" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c156" value="&lt;u&gt;booking_id&lt;/u&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="booking">
+          <mxGeometry as="geometry" x="57" y="26" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c157" value="bigint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="booking">
+          <mxGeometry as="geometry" x="194" y="26" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c158" value="&lt;b&gt;FK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="booking">
+          <mxGeometry as="geometry" x="5" y="48" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c159" value="trip_id" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="booking">
+          <mxGeometry as="geometry" x="57" y="48" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c160" value="bigint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="booking">
+          <mxGeometry as="geometry" x="194" y="48" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c161" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="booking">
+          <mxGeometry as="geometry" x="5" y="70" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c162" value="party_size" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="booking">
+          <mxGeometry as="geometry" x="57" y="70" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c163" value="smallint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="booking">
+          <mxGeometry as="geometry" x="194" y="70" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c164" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="booking">
+          <mxGeometry as="geometry" x="5" y="92" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c165" value="catalog_price" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="booking">
+          <mxGeometry as="geometry" x="57" y="92" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c166" value="numeric(12,2)" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="booking">
+          <mxGeometry as="geometry" x="194" y="92" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c167" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="booking">
+          <mxGeometry as="geometry" x="5" y="114" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c168" value="discount_percent" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="booking">
+          <mxGeometry as="geometry" x="57" y="114" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c169" value="numeric(5,2)" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="booking">
+          <mxGeometry as="geometry" x="194" y="114" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c170" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="booking">
+          <mxGeometry as="geometry" x="5" y="136" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c171" value="booked_at" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="booking">
+          <mxGeometry as="geometry" x="57" y="136" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c172" value="timestamptz" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="booking">
+          <mxGeometry as="geometry" x="194" y="136" width="82" height="22" />
+        </mxCell>
+        <mxCell id="member" value="booking_traveler" vertex="1" style="swimlane;html=0;startSize=26;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;fontStyle=1;align=center;" parent="1">
+          <mxGeometry as="geometry" x="1017" y="569" width="277" height="136" />
+        </mxCell>
+        <mxCell id="c173" value="" vertex="1" style="shape=line;html=0;strokeColor=#111111;direction=south;" parent="member">
+          <mxGeometry as="geometry" x="49" y="26" width="2" height="110" />
+        </mxCell>
+        <mxCell id="c174" value="&lt;b&gt;PK/FK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="member">
+          <mxGeometry as="geometry" x="5" y="26" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c175" value="&lt;u&gt;booking_id&lt;/u&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="member">
+          <mxGeometry as="geometry" x="57" y="26" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c176" value="bigint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="member">
+          <mxGeometry as="geometry" x="194" y="26" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c177" value="&lt;b&gt;PK/FK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="member">
+          <mxGeometry as="geometry" x="5" y="48" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c178" value="&lt;u&gt;client_id&lt;/u&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="member">
+          <mxGeometry as="geometry" x="57" y="48" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c179" value="bigint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="member">
+          <mxGeometry as="geometry" x="194" y="48" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c180" value="&lt;b&gt;FK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="member">
+          <mxGeometry as="geometry" x="5" y="70" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c181" value="trip_id" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="member">
+          <mxGeometry as="geometry" x="57" y="70" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c182" value="bigint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="member">
+          <mxGeometry as="geometry" x="194" y="70" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c183" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="member">
+          <mxGeometry as="geometry" x="5" y="92" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c184" value="contract_price" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="member">
+          <mxGeometry as="geometry" x="57" y="92" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c185" value="numeric(12,2)" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="member">
+          <mxGeometry as="geometry" x="194" y="92" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c186" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="member">
+          <mxGeometry as="geometry" x="5" y="114" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c187" value="agreed_compensation" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="member">
+          <mxGeometry as="geometry" x="57" y="114" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c188" value="numeric(12,2)" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="member">
+          <mxGeometry as="geometry" x="194" y="114" width="82" height="22" />
+        </mxCell>
+        <mxCell id="claim" value="claim" vertex="1" style="swimlane;html=0;startSize=26;horizontal=1;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#111111;fontFamily=Arial;fontSize=17;fontStyle=1;align=center;" parent="1">
+          <mxGeometry as="geometry" x="1017" y="831" width="277" height="180" />
+        </mxCell>
+        <mxCell id="c189" value="" vertex="1" style="shape=line;html=0;strokeColor=#111111;direction=south;" parent="claim">
+          <mxGeometry as="geometry" x="49" y="26" width="2" height="154" />
+        </mxCell>
+        <mxCell id="c190" value="&lt;b&gt;PK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="5" y="26" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c191" value="&lt;u&gt;claim_id&lt;/u&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="57" y="26" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c192" value="bigint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="194" y="26" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c193" value="&lt;b&gt;FK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="5" y="48" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c194" value="booking_id" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="57" y="48" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c195" value="bigint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="194" y="48" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c196" value="&lt;b&gt;FK&lt;/b&gt;" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="5" y="70" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c197" value="client_id" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="57" y="70" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c198" value="bigint" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="194" y="70" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c199" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="5" y="92" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c200" value="reason" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="57" y="92" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c201" value="text" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="194" y="92" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c202" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="5" y="114" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c203" value="claimed_on" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="57" y="114" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c204" value="date" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="194" y="114" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c205" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="5" y="136" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c206" value="paid_on" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="57" y="136" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c207" value="date" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="194" y="136" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c208" value="" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="5" y="158" width="42" height="22" />
+        </mxCell>
+        <mxCell id="c209" value="amount" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=13;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="57" y="158" width="139" height="22" />
+        </mxCell>
+        <mxCell id="c210" value="numeric(12,2)" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;strokeColor=none;fillColor=none;" parent="claim">
+          <mxGeometry as="geometry" x="194" y="158" width="82" height="22" />
+        </mxCell>
+        <mxCell id="c211" value="" edge="1" parent="1" source="country" target="city" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=15;endSize=15;exitX=1.0000;exitY=0.5429;exitPerimeter=0;entryX=0.0000;entryY=0.4130;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c212" value="" edge="1" parent="1" source="city" target="hotel" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=15;endSize=15;exitX=1.0000;exitY=0.4130;exitPerimeter=0;entryX=0.0000;entryY=0.3333;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c213" value="" edge="1" parent="1" source="country" target="route" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=15;endSize=15;exitX=0.4982;exitY=1.0000;exitPerimeter=0;entryX=0.4982;entryY=0.0000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c214" value="" edge="1" parent="1" source="city" target="step" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=15;endSize=15;exitX=0.4224;exitY=1.0000;exitPerimeter=0;entryX=0.4224;entryY=0.0000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c215" value="" edge="1" parent="1" source="route" target="step" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=15;endSize=15;exitX=1.0000;exitY=0.3603;exitPerimeter=0;entryX=0.0000;entryY=0.2426;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c216" value="" edge="1" parent="1" source="hotel" target="step" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=15;endSize=15;exitX=0.3863;exitY=1.0000;exitPerimeter=0;entryX=0.9134;entryY=0.0000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="794" y="192" />
+              <mxPoint x="610" y="192" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c217" value="" edge="1" parent="1" source="route" target="trip" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=15;endSize=15;exitX=0.4982;exitY=1.0000;exitPerimeter=0;entryX=0.2455;entryY=0.0000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="165" y="493" />
+              <mxPoint x="425" y="493" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c218" value="" edge="1" parent="1" source="rep" target="trip" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=15;endSize=15;exitX=1.0000;exitY=0.3382;exitPerimeter=0;entryX=0.0000;entryY=0.2556;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c219" value="" edge="1" parent="1" source="trip" target="booking" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=15;endSize=15;exitX=1.0000;exitY=0.2556;exitPerimeter=0;entryX=0.0000;entryY=0.2911;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c220" value="" edge="1" parent="1" source="booking" target="member" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;startArrow=ERmandOne;endArrow=ERoneToMany;startSize=15;endSize=15;exitX=1.0000;exitY=0.2911;exitPerimeter=0;entryX=0.0000;entryY=0.3382;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c221" value="" edge="1" parent="1" source="client" target="member" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=15;endSize=15;exitX=0.4982;exitY=1.0000;exitPerimeter=0;entryX=0.4982;entryY=0.0000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c222" value="" edge="1" parent="1" source="member" target="claim" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.2;startArrow=none;endArrow=none;fontFamily=Arial;fontSize=15;startArrow=ERmandOne;endArrow=ERzeroToOne;startSize=15;endSize=15;exitX=0.4982;exitY=1.0000;exitPerimeter=0;entryX=0.4982;entryY=0.0000;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c223" value="Схема voyage, PostgreSQL 18. Типы данных показаны справа от полей." vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="240.0" y="918" width="820" height="22" />
+        </mxCell>
+        <mxCell id="c224" value="PK — первичный ключ; FK — внешний ключ; UQ — уникальный ключ." vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="240.0" y="943" width="820" height="22" />
+        </mxCell>
+        <mxCell id="c225" value="Технические поля country_id, city_id и trip_id участвуют в составных FK." vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="200.0" y="968" width="900" height="22" />
+        </mxCell>
+        <mxCell id="c226" value="Состав составных ключей, индексы и триггеры см. в 01_schema.sql." vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=0;" parent="1">
+          <mxGeometry as="geometry" x="200.0" y="993" width="900" height="22" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
