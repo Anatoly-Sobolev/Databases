@@ -1,0 +1,4 @@
+*.sql text eol=lf
+*.drawio text eol=lf
+*.pdf binary
+*.backup binary
